@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let nota1 = prompt("Digite a primeira nota: ");
+let nota2 = prompt("Digite a segunda nota: ");
+
+// Convertendo para número
+nota1 = Number(nota1);
+nota2 = Number(nota2);
+
+// Calculando a média
+let media = (nota1 + nota2) / 2;
+
+// Mostrando as notas
+document.writeln("A primeira nota foi: " + nota1 + "<br>");
+document.writeln("A segunda nota foi: " + nota2 + "<br>");
+document.writeln("A média das notas é: " + media + "<br>");
+
+// Verificando se foi aprovado ou reprovado
+if (media >= 6) {
+    document.writeln("Resultado: Aprovado!");
+} else {
+    document.writeln("Resultado: Reprovado!");
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let numero = prompt("Digite um número: ");
+
+
+        numero = Number(numero);
+
+
+        if (numero >= 40 && numero <= 50) {
+            document.writeln("Valor está no intervalo de 40 a 50.");
+        } else if (numero >= 30 && numero < 40) {
+            document.writeln("Valor está no intervalo de 30 a 40.");
+        } else if (numero >= 20 && numero < 30) {
+            document.writeln("Valor está no intervalo de 20 a 30.");
+        } else {
+            document.writeln("Valor fora dos intervalos estabelecidos.");
+        }
+    </script>
+</body>
+
+</html>
